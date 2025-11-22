@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FULLY LOADED JETT | FLJ Clan</title>
+<style>
+/* ===== GENERAL STYLING ===== */
+body { font-family: 'Arial', sans-serif; background-color: #111; color: #fff; margin:0; padding:0; }
+header { background-color: #220000; padding:20px; text-align:center; position:sticky; top:0; z-index:1000; }
+header h1 { color: #ff0000; font-size:2.5em; margin:0; }
+.clan-tag { color:#fff; font-size:1em; }
+nav { margin-top:10px; }
+nav a { color:#ff4444; text-decoration:none; margin:0 10px; font-weight:bold; cursor:pointer; }
+nav a:hover { color:#ff0000; }
+section { padding:20px; display:none; }
+.active { display:block; }
+
+/* ===== HERO & NEWS ===== */
+.hero { background-color: #330000; padding:50px 20px; text-align:center; }
+.news { padding:20px; border-top:2px solid #ff0000; }
+.news ul { list-style:none; padding:0; }
+.news li { padding:10px 0; border-bottom:1px solid #444; }
+
+/* ===== MEMBERS ===== */
+.members-section h2,.members-section h3 { color:#ff0000; margin-top:20px; border-bottom:2px solid #ff4444; padding-bottom:5px; }
+.members-section ul { list-style:none; padding:0; }
+.members-section li { background-color:#220000; margin:5px 0; padding:10px; border-left:5px solid #ff0000; font-weight:bold; }
+
+/* ===== ABOUT ===== */
+.about-section h2,.about-section h3 { color:#ff0000; margin-top:20px; border-bottom:2px solid #ff4444; padding-bottom:5px; }
+.about-section p { background-color:#220000; padding:15px; margin:10px 0; border-left:5px solid #ff0000; line-height:1.6; }
+
+/* ===== RULES ===== */
+.rules-section h2,.rules-section h3 { color:#ff0000; margin-top:20px; border-bottom:2px solid #ff4444; padding-bottom:5px; }
+.rules-section ul { list-style:disc inside; background-color:#220000; padding:15px; margin:10px 0; border-left:5px solid #ff0000; }
+.rules-section li { margin:8px 0; }
+
+/* ===== APPLY ===== */
+.apply-section h2 { color:#ff0000; margin-top:20px; border-bottom:2px solid #ff4444; padding-bottom:5px; }
+.apply-section p { background-color:#220000; padding:15px; margin:10px 0; border-left:5px solid #ff0000; line-height:1.6; text-align:center; }
+.apply-section a { background-color:#ff0000; color:#fff; padding:10px 20px; text-decoration:none; border-radius:5px; font-weight:bold; }
+
+/* ===== GALLERY ===== */
+.gallery-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:15px; }
+.gallery-grid img { width:100%; height:auto; border:3px solid #ff0000; border-radius:8px; transition:transform 0.3s; }
+.gallery-grid img:hover { transform:scale(1.05); border-color:#ff4444; }
+
+/* ===== CLAN WARS ===== */
+.wars-table { width:100%; border-collapse:collapse; margin-top:20px; }
+.wars-table th,.wars-table td { border:2px solid #ff0000; padding:10px; text-align:center; background-color:#220000; }
+.wars-table th { background-color:#330000; color:#ff6666; }
+.wars-table tbody tr:hover { background-color:#440000; }
+
+/* ===== FOOTER ===== */
+footer { background-color:#220000; text-align:center; padding:15px; color:#ff4444; margin-top:20px; }
+
+/* ===== MEDIA PLACEHOLDERS ===== */
+img.placeholder { width:100%; height:150px; background:#330000; display:block; object-fit:cover; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>FULLY LOADED JETT <span class="clan-tag">(FLJ)</span></h1>
+<nav>
+<a onclick="showSection('home')">Home</a>
+<a onclick="showSection('about')">About</a>
+<a onclick="showSection('members')">Members</a>
+<a onclick="showSection('gallery')">Gallery</a>
+<a onclick="showSection('rules')">Rules</a>
+<a onclick="showSection('apply')">Apply</a>
+<a onclick="showSection('clanwars')">Clan Wars</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="active">
+<div class="hero">
+<h2>Welcome to the Most Aggressive GTA SAMP Clan!</h2>
+<p>Join FLJ, dominate in San Andreas, and leave your mark!</p>
+</div>
+<div class="news">
+<h2>Latest Clan News</h2>
+<ul>
+<li>FLJ defeated rival clan X 90:71!</li>
+<li>New members have joined FLJ this week!</li>
+<li>Upcoming clan war scheduled for Saturday.</li>
+</ul>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="about-section">
+<h2>About FULLY LOADED JETT (FLJ)</h2>
+<p>FULLY LOADED JETT (FLJ) is an aggressive GTA San Andreas SAMP clan built by Algerian players since <strong>2021</strong>. 
+Our clan is focused on competitive gaming, esports-style domination, and building a strong community of skilled players. 
+We play hard, win hard, and welcome members who share our passion for GTA SAMP and competitive gameplay.</p>
+<h3>Our Mission</h3>
+<p>To become the most respected and feared clan in GTA San Andreas SAMP by maintaining discipline, teamwork, and top-tier gameplay.</p>
+<h3>Our Vision</h3>
+<p>To grow a community of dedicated gamers, dominate clan wars, and represent Algerian players in the global SAMP scene.</p>
+</div>
+</section>
+
+<!-- MEMBERS -->
+<section id="members">
+<div class="members-section">
+<h2>Clan Founder</h2>
+<ul><li>👑 M3rfe (Algeria)</li></ul>
+
+<h2>Clan Acting Management</h2>
+<ul>
+<li>🎮 verylewd</li>
+<li>🎮 Sarbia</li>
+<li>🎮 lucci (Algeria)</li>
+</ul>
+
+<h2>Clan Leaders</h2>
+<ul><li>🔥 lucci (Algeria)</li></ul>
+
+<h2>Clan Members</h2>
+<ul>
+<li>Astan.flj</li>
+<li>Clayde.flj</li>
+<li>DVEAURE.flj</li>
+<li>Diesel.flj</li>
+<li>kimmy.flj</li>
+<li>nuf.flj</li>
+<li>Resteko.flj</li>
+<li>reiwarhammer.flj</li>
+<li>themarexx.flj</li>
+<li>vitv.flj</li>
+<li>woke107.flj</li>
+<li>kreptex.flj</li>
+<li>Hero.flj</li>
+<li>fLJ@Kakshi</li>
+<li>fLJ]CDawg</li>
+<li>fLJ.Resetko_</li>
+</ul>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<div class="gallery-section">
+<h2>Clan Media & Screenshots</h2>
+<p>Check out our epic moments, clan wars, and victories!</p>
+<div class="gallery-grid">
+<img src="" alt="Screenshot 1" class="placeholder">
+<img src="" alt="Screenshot 2" class="placeholder">
+<img src="" alt="Screenshot 3" class="placeholder">
+<img src="" alt="Screenshot 4" class="placeholder">
+<img src="" alt="Screenshot 5" class="placeholder">
+<img src="" alt="Screenshot 6" class="placeholder">
+</div>
+</div>
+</section>
+
+<!-- RULES -->
+<section id="rules">
+<div class="rules-section">
+<h2>Clan Rules</h2>
+<h3>Be Respectful</h3>
+<ul>
+<li>Treat everyone with respect — no harassment, bullying, hate speech, or discrimination.</li>
+<li>Keep discussions friendly and constructive.</li>
+<li>No racist, sexist, or offensive jokes/memes.</li>
+</ul>
+<h3>No Spam or Flooding</h3>
+<ul>
+<li>Avoid spamming text, emojis, images, or voice channels.</li>
+<li>No chain messages or repeated trolling.</li>
+</ul>
+<h3>No Advertising Without Permission</h3>
+<ul>
+<li>No promoting other servers, websites, or products unless approved by staff.</li>
+<li>Keep self-promotion in designated areas.</li>
+</ul>
+</div>
+</section>
+
+<!-- APPLY -->
+<section id="apply">
+<div class="apply-section">
+<h2>Join FLJ Clan</h2>
+<p>To apply for FULLY LOADED JETT (FLJ), please join our Discord and create a ticket:</p>
+<p>
+  <a href="https://discord.gg/erVNRSa6gz" target="_blank">Join Discord to Apply</a>
+</p>
+</div>
+</section>
+
+<!-- CLAN WARS -->
+<section id="clanwars">
+<div class="wars-section">
+<h2>Clan Wars</h2>
+<table class="wars-table">
+<thead>
+<tr><th>Match</th><th>Date</th><th>Type</th><th>Result</th><th>Map</th></tr>
+</thead>
+<tbody>
+<tr><td>fSc vs fLj</td><td>2025-08-14</td><td>Run/Skinshot 2v2</td><td>90:71</td><td>SF Airport</td></tr>
+<tr><td>wT vs fLj</td><td>2025-08-14</td><td>Run/Skinshot 2v2</td><td>90:78</td><td>SF Airport</td></tr>
+<tr><td>dF vs fLj</td><td>2025-08-22</td><td>Run/Skinshot 2v2</td><td>90:75</td><td>SF Airport</td></tr>
+<tr><td>fSc vs fLj</td><td>2025-09-02</td><td>Run/Skinshot 2v2</td><td>90:59</td><td>SF Airport</td></tr>
+<tr><td>wT vs fLj</td><td>2025-09-11</td><td>Run/Skinshot 2v2</td><td>88:84</td><td>SF Airport</td></tr>
+<tr><td>dF vs fLj</td><td>2025-09-16</td><td>Walk/Skinshot 2v2</td><td>138:106</td><td>Warehouse/SF Airport</td></tr>
+<tr><td>fLj vs LsP</td><td>2025-09-20</td><td>Run/Skinshot 2v2</td><td>90:65</td><td>SF Airport</td></tr>
+<tr><td>fLj vs vOw</td><td>2025-09-21</td><td>Run/Skinshot 2v2</td><td>89:84</td><td>SF Airport</td></tr>
+<tr><td>wT vs fLj</td><td>2025-10-12</td><td>Run/Skinshot 2v2</td><td>90:68</td><td>SF Airport</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<footer>
+<p>© 2025 FULLY LOADED JETT CLAN (FLJ) | All Rights Reserved</p>
+</footer>
+
+<script>
+function showSection(id) {
+  const sections = document.querySelectorAll('section');
+  sections.forEach(sec => sec.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
